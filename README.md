@@ -2,22 +2,6 @@
 ###### Poniżej znajduje się podział zadań. Jest to sprecyzowany podział wg tego zaproponowanego (zadania.pdf). Jest to sugestia wykonania zadań, tak aby były one spójne we wszystkich grupach. W przypadku nieścisłości lub pytań prosimy o kontakt.
 ---
 
-#### **OGÓLNE USTALENIA**
-1. **Przepływ danych:**
-   - **Przygotowanie (G2 / G3):** `plik / obraz / tekst` → `bytes` → `padding (wielokrotność 8 B)` → `bloki po 8 bajtów`
-   - **Rdzeń DES (G1):** `blok 8 B` → `tablica 64 bitów [0, 1, ...]` → `rundy DES` → `blok 8 B`
-   - **Wynik (G2 / G3):** `łączenie bloków (bytes)` → *(przy deszyfrowaniu: `unpad`)* → `zapis do pliku`
-2. **Pliki i tekst:** pliki należy wczytywać i zapisywać binarnie (`"rb"` / `"wb"`), aby operować na typie `bytes` (tekst z konsoli należy konwertować na bajty w UTF-8).
-3. **Interfejs między grupami:** blok, klucz oraz wektor `IV` mają długość **8 bajtów (64 bity)** i w takiej formie (`bytes`) należy przekazywać je między funkcjami (`E_k`, `D_k`, `CBC`, `CFB`, `ECB`).
-4. **Klucz i `IV` na wejściu:** przy wczytywaniu z pliku lub z klawiatury należy zapewnić, aby po konwersji na bajty miały zawsze **8 bajtów (64 bity)**.
-5. **Reprezentacja bitowa (Grupa 1 oraz konwersja w Grupie 2):** bajty należy przekształcać na bity w kolejności **Big-Endian** (od najstarszego bitu bajtu) i przechowywać jako listę `0` i `1`, np. `[0, 1, 0, 1, ...]` (64 elementy na blok).
-6. **Indeksowanie w permutacjach:** tablice DES numerują bity od **`1` do `N`**, więc przy odwołaniach do listy bitów w Pythonie należy odejmować `1` od indeksu.
-7. **Padding:** dane należy dopełnić do wielokrotności 8 bajtów (np. PKCS#7 – wybór określa i dokumentuje Grupa 2) i stosować go spójnie we wszystkich trybach (`ECB`, `CBC`, `CFB`).
-8. **Wspólne testy:** wszystkie grupy (w tym Grupa 5) testują kod na tym samym pliku tekstowym, obrazie BMP oraz kluczach od Grupy 4.
-9. **Git:** każda grupa działa na swoim wewnętrznym branchu, **PLIKI POTRZEBNE DO WYKONANIA NASTĘPNYCH ZADAŃ** będą na głównym branchu, ich łączeniem zajmuje się **GRUPA KOORDYNUJĄCA**. Gotowe rozwiązania również będą znajdować się na głównym branchu. **W PRZYPADKU PYTAŃ, NALEŻY BEZWŁOCZNIE, NATYCHMIASTOWO KONTAKTOWAĆ SIĘ Z GRUPĄ KOORDYNUJĄCĄ**.
-
----
-
 #### **GRUPA 1** (Sieć Feistela i DES)
 1. **Implementacja w Pythonie permutacji IP i FP, rozszerzenia E, S-boxów, permutacji P oraz harmonogramu podkluczy.** 
 Należy zaimplementować funkcje:
