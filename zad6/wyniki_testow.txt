@@ -1,0 +1,16 @@
+test_corrupted_padding_detected (__main__.TestErrorDetection.test_corrupted_padding_detected)
+Zmiana ostatniego bloku szyfrogramu psuje padding -> ValueError (nie zawieszenie). ... ok
+test_error_propagation (__main__.TestErrorDetection.test_error_propagation)
+Zmiana 1 bitu szyfrogramu w bloku nr 2 (16 rund): ... ok
+test_wrong_key_detected (__main__.TestErrorDetection.test_wrong_key_detected)
+Z³y klucz: nigdy nie zwraca orygina³u, prawie zawsze wykrywa to b³êdem paddingu. ... ok
+test_cli (__main__.TestFiles.test_cli)
+Interfejs konsolowy: poprawny przebieg oraz b³êdy bez tracebacka. ... ok
+test_decrypt_damaged_files (__main__.TestFiles.test_decrypt_damaged_files) ... ok
+test_decrypt_wrong_key_writes_nothing (__main__.TestFiles.test_decrypt_wrong_key_writes_nothing) ... ok
+test_file_roundtrip_various_sizes (__main__.TestFiles.test_file_roundtrip_various_sizes) ... ok
+test_missing_file (__main__.TestFiles.test_missing_file) ... ok
+test_mode_name_case_insensitive_and_unknown (__main__.TestFiles.test_mode_name_case_insensitive_and_unknown) ... ok
+test_read_key_formats (__main__.TestFiles.test_read_key_formats) ... ok
+test_sample_files (__main__.TestFiles.test_sample_files)
+Pliki próbne z repozytorium (tekst 0 B-5 kB, BMP 49 kB i 786 kB), 2 i 16 rund. ... ^C
