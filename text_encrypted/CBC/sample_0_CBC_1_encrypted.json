@@ -1,0 +1,9 @@
+{
+    "original_filename": "sample_0_CBC_1",
+    "mode": "CBC",
+    "key": "b'\\x8e\\xb6\\r\\\\U\\x99mJ'",
+    "iv": "b'\\xd1\\xb3\\xc84\\xab\\xc3\\x810'",
+    "rounds": 1,
+    "plaintext": "",
+    "ciphertext": "yeuAKfaL3Ww="
+}

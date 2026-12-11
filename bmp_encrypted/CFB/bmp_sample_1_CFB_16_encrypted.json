@@ -1,0 +1,7 @@
+{
+    "original_filename": "bmp_sample_1.bmp",
+    "mode": "CFB",
+    "key": "931dd1dd76525e24",
+    "iv": "d999d25932a0ea2f",
+    "rounds": 16
+}

@@ -1,0 +1,9 @@
+{
+    "original_filename": "kot.txt",
+    "mode": "CBC",
+    "key": "fd2857e06147f551",
+    "iv": "dc820031f0da1d52",
+    "rounds": 8,
+    "plaintext": "ala ma kota",
+    "ciphertext": "U31dDn4sIB9OrF1Q1cmUEw=="
+}

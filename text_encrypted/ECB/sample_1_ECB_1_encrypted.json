@@ -1,0 +1,9 @@
+{
+    "original_filename": "sample_1_ECB_1",
+    "mode": "ECB",
+    "key": "b'4\\x02\\xcd\\xb2L_\\xd6\\xd4'",
+    "iv": null,
+    "rounds": 1,
+    "plaintext": "1",
+    "ciphertext": "cFYDVgIGFgY="
+}
