@@ -1,0 +1,4 @@
+mode,enc_s,dec_s,enc_kBps,dec_kBps,roundtrip_ok
+ECB,0.5367,0.5224,357.7,367.5,True
+CBC,0.5971,0.6553,321.6,293.0,True
+CFB,0.6331,0.6088,303.3,315.4,True

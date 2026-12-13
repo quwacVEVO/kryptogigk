@@ -1,0 +1,25 @@
+[1/4] Testowanie rdzenia DES (D_k(E_k(x)) == x oraz wektor NIST 16 rund)...
+      -> Zweryfikowano bit-po-bicie z biblioteką pycryptodome.
+[2/4] Testowanie trybów ECB, CBC, CFB, skrajnych długości (0 B, 1 B, 7 B, 8 B, 9 B) i obsługi błędów...
+      -> Wszystkie pliki z text_samples/ zaszyfrowane i odszyfrowane bezbłędnie (ECB, CBC, CFB).
+[3/4] Testowanie obrazów BMP, histogramów, pomiarów czasu i wpływu liczby rund...
+
+      Wyniki dla bmp_sample_0.bmp (2 rundy):
+      Tryb | Szyfrowanie [s] | Deszyfrowanie [s] | Zgodność 1:1
+      ECB  |        0.342686 |          0.442839 | True
+      CBC  |        0.322401 |          0.352973 | True
+      CFB  |        0.331280 |          0.337754 | True
+      -> Wygenerowano obrazy i histogramy dla 2, 4, 8 oraz 16 rund (bmp_sample_0.bmp).
+
+      Wyniki dla bmp_sample_1.bmp (2 rundy):
+      Tryb | Szyfrowanie [s] | Deszyfrowanie [s] | Zgodność 1:1
+      ECB  |        5.234147 |          5.145165 | True
+      CBC  |        5.389451 |          5.814033 | True
+      CFB  |        5.502448 |          5.454671 | True
+
+[4/4] Analiza propagacji błędu 1 bitu w szyfrogramie (ECB vs CBC vs CFB)...
+      Tryb ECB: uszkodzone bloki 8-bajtowe = 1
+      Tryb CBC: uszkodzone bloki 8-bajtowe = 2
+      Tryb CFB: uszkodzone bloki 8-bajtowe = 2
+
+WSZYSTKIE TESTY ZAKOŃCZONE SUKCESEM.
