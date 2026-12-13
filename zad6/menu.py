@@ -1,6 +1,6 @@
 import ecb
 import key_and_iv
-from zadanie_6 import encrypt_image, decrypt_image
+from zadanie_6 import encrypt_image, decrypt_image, check_image_match
 from Lab6_gr_2 import encrypt_cbc, encrypt_cfb, decrypt_cbc, decrypt_cfb
 import json
 import base64
@@ -417,6 +417,14 @@ def main_menu():
             except ValueError as e:
                 print(f"Błąd odszyfrowania obrazu: {e}")
                 return
+
+            original_path = Path("bmp_samples") / metadata["original_filename"]
+            decrypted_path = output_folder / result_filename
+
+            if check_image_match(str(original_path), str(decrypted_path)):
+                print("Odszyfrowany obraz jest zgodny z oryginałem")
+            else:
+                print("Odszyfrowany obraz różni się od oryginału")
 
             print(f"Zapisano odszyfrowany obraz: {output_folder / result_filename}")
 
